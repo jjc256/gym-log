@@ -111,6 +111,26 @@
           "side": "right"
         }
       ]
+    },
+    {
+      "exercise": "overhead-press",
+      "equipment": "machine",
+      "sets": [
+        {
+          "id": "overhead-press-1",
+          "load": 140,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2
+        },
+        {
+          "id": "overhead-press-2",
+          "load": 140,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
