@@ -1,5 +1,5 @@
 {
-  "id": "2026-11-28-equinox-fulton-market",
+  "id": "equinox-fulton-market",
   "date": "2026-11-28",
   "location": "equinox-fulton-market",
   "exercises": [
@@ -12,8 +12,7 @@
           "load": 135,
           "unit": "lb",
           "reps": 3,
-          "rir": 4,
-          "kind": "warmup"
+          "rir": 4
         },
         {
           "id": "bench-2",
@@ -21,15 +20,9 @@
           "unit": "lb",
           "reps": 1,
           "rir": 1
-        },
-        {
-          "id": "bench-3",
-          "load": 185,
-          "unit": "lb",
-          "reps": 0,
-          "notes": "Failed attempt"
         }
-      ]
+      ],
+      "notes": "Failed attempt at 185 lb (0 reps)."
     },
     {
       "exercise": "bicep-curl",
@@ -68,6 +61,19 @@
           "unit": "lb",
           "reps": 8,
           "rir": 2
+        }
+      ]
+    },
+    {
+      "exercise": "abdominal-crunch",
+      "equipment": "machine",
+      "sets": [
+        {
+          "id": "crunch-1",
+          "load": 115,
+          "unit": "lb",
+          "reps": 4,
+          "rir": 1
         }
       ]
     }
