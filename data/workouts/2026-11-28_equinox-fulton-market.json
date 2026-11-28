@@ -89,6 +89,28 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "lateral-raise",
+      "equipment": "cable",
+      "sets": [
+        {
+          "id": "lateral-raise-left-1",
+          "load": 20,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 3,
+          "side": "left"
+        },
+        {
+          "id": "lateral-raise-right-1",
+          "load": 20,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 3,
+          "side": "right"
+        }
+      ]
     }
   ]
 }
