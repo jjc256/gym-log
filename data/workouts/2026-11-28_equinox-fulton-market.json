@@ -1,0 +1,75 @@
+{
+  "id": "2026-11-28-equinox-fulton-market",
+  "date": "2026-11-28",
+  "location": "equinox-fulton-market",
+  "exercises": [
+    {
+      "exercise": "bench-press",
+      "equipment": "barbell",
+      "sets": [
+        {
+          "id": "bench-1",
+          "load": 135,
+          "unit": "lb",
+          "reps": 3,
+          "rir": 4,
+          "kind": "warmup"
+        },
+        {
+          "id": "bench-2",
+          "load": 165,
+          "unit": "lb",
+          "reps": 1,
+          "rir": 1
+        },
+        {
+          "id": "bench-3",
+          "load": 185,
+          "unit": "lb",
+          "reps": 0,
+          "notes": "Failed attempt"
+        }
+      ]
+    },
+    {
+      "exercise": "bicep-curl",
+      "equipment": "ez-bar",
+      "sets": [
+        {
+          "id": "curl-1",
+          "load": 60,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 3
+        },
+        {
+          "id": "curl-2",
+          "load": 70,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 2
+        },
+        {
+          "id": "curl-3",
+          "load": 70,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2
+        }
+      ]
+    },
+    {
+      "exercise": "supinated-curl",
+      "equipment": "ez-bar",
+      "sets": [
+        {
+          "id": "supinated-1",
+          "load": 40,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2
+        }
+      ]
+    }
+  ]
+}
