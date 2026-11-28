@@ -172,5 +172,15 @@
     "id": "spinal-flexion",
     "name": "Spinal flexion",
     "aliases": []
+  },
+  {
+    "id": "bench-press",
+    "name": "Bench press",
+    "aliases": []
+  },
+  {
+    "id": "supinated-curl",
+    "name": "Supinated curl",
+    "aliases": []
   }
 ]
