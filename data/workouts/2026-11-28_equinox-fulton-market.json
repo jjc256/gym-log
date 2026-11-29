@@ -66,7 +66,7 @@
     },
     {
       "exercise": "abdominal-crunch",
-      "equipment": "machine",
+      "equipment": "abdominal-crunch-machine",
       "sets": [
         {
           "id": "crunch-1",
@@ -79,7 +79,7 @@
     },
     {
       "exercise": "leg-curl",
-      "equipment": "machine",
+      "equipment": "leg-curl-machine",
       "sets": [
         {
           "id": "leg-curl-1",
@@ -92,7 +92,7 @@
     },
     {
       "exercise": "lateral-raise",
-      "equipment": "cable",
+      "equipment": "cable-machine",
       "sets": [
         {
           "id": "lateral-raise-left-1",
@@ -114,7 +114,7 @@
     },
     {
       "exercise": "overhead-press",
-      "equipment": "machine",
+      "equipment": "overhead-press-machine",
       "sets": [
         {
           "id": "overhead-press-1",
