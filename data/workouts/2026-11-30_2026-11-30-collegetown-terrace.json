@@ -130,6 +130,26 @@
           "side": "left"
         }
       ]
+    },
+    {
+      "exercise": "bicep-curl",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-11-30-collegetown-terrace-bicep-curl-1",
+          "load": 35,
+          "unit": "lb",
+          "reps": 9,
+          "rir": 1
+        },
+        {
+          "id": "2026-11-30-collegetown-terrace-bicep-curl-2",
+          "load": 35,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
