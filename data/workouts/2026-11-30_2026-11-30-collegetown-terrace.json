@@ -52,6 +52,26 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "tricep-extension",
+      "equipment": "tricep-extension-machine",
+      "sets": [
+        {
+          "id": "2026-11-30-collegetown-terrace-tricep-extension-1",
+          "load": 75,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 1
+        },
+        {
+          "id": "2026-11-30-collegetown-terrace-tricep-extension-2",
+          "load": 75,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
