@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-01-collegetown-terrace",
+  "date": "2026-12-01",
+  "location": "collegetown-terrace",
+  "exercises": [
+    {
+      "exercise": "chest-press",
+      "equipment": "chest-press-machine",
+      "sets": [
+        {
+          "id": "2026-12-01-collegetown-terrace-chest-press-1",
+          "load": 210,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-01-collegetown-terrace-chest-press-2",
+          "load": 210,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 0
+        }
+      ]
+    }
+  ]
+}
