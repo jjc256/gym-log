@@ -19,6 +19,10 @@ assert.notEqual(comparisonKey({...base,exercise:'row'}),comparisonKey(base));
 
 assert.ok(Math.abs(impliedOneRM(100,8,2)-133.33333333333331)<1e-9);
 assert.equal(impliedOneRM(100,8,undefined),null);
+assert.equal(impliedOneRM(200,0,0),null);
+const failedAttempt=strengthSeries([{...base,load:200,reps:0,rir:0}])[0];
+assert.equal(failedAttempt.bestEstimate,null);
+assert.equal(failedAttempt.actualPR,null);
 let groups=strengthSeries([
   base,
   {...base,id:'b',workout:'w-b',date:'2026-09-02',load:110},
