@@ -33,9 +33,18 @@ class GymLogTests(unittest.TestCase):
             with self.assertRaises(ValueError):self.validate(w)
 
     def test_invalid_inputs(self):
-        for field,value in [('load',-1),('load',True),('unit','lbs'),('reps',0),('reps',True),('rir',-1)]:
+        for field,value in [('load',-1),('load',True),('unit','lbs'),('reps',-1),('reps',True),('rir',-1)]:
             w=copy.deepcopy(self.workout);w['exercises'][0]['sets'][0][field]=value
             with self.assertRaises(ValueError):self.validate(w)
+
+    def test_failed_attempt(self):
+        w=copy.deepcopy(self.workout)
+        s=w['exercises'][0]['sets'][0]
+        s['reps']=0
+        s.pop('rpe',None)
+        s['rir']=0
+        s['kind']='working'
+        self.validate(w)
 
     def test_catalog_no_longer_has_load_scope(self):
         with tempfile.TemporaryDirectory() as directory:
