@@ -36,6 +36,26 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "weighted-pull-up",
+      "equipment": "weight-belt",
+      "sets": [
+        {
+          "id": "2026-12-03-collegetown-terrace-weighted-pull-up-1",
+          "load": 20,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 2
+        },
+        {
+          "id": "2026-12-03-collegetown-terrace-weighted-pull-up-2",
+          "load": 20,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
