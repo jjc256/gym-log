@@ -74,7 +74,7 @@ def validate_workout(w, exercises, locations):
             if 'load' in s:
                 require(number(s['load']) and s['load'] >= 0, 'Load must be a finite nonnegative number')
                 require(s['unit'] in ('lb', 'kg'), 'Unit must be lb or kg')
-            require(type(s['reps']) is int and s['reps'] > 0, 'Reps must be a positive integer')
+            require(type(s['reps']) is int and s['reps'] >= 0, 'Reps must be a nonnegative integer')
             require(not ('rir' in s and 'rpe' in s), 'Record RIR or RPE, not both')
             if 'rir' in s:
                 require(number(s['rir']) and s['rir'] >= 0, 'RIR must be nonnegative')
