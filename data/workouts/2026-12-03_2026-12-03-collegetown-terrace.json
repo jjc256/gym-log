@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-03-collegetown-terrace",
+  "date": "2026-12-03",
+  "location": "collegetown-terrace",
+  "exercises": [
+    {
+      "exercise": "incline-bench-press",
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "id": "2026-12-03-collegetown-terrace-incline-1",
+          "load": 50,
+          "unit": "lb",
+          "reps": 7,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-03-collegetown-terrace-incline-2",
+          "load": 65,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 2
+        },
+        {
+          "id": "2026-12-03-collegetown-terrace-incline-3",
+          "load": 65,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-03-collegetown-terrace-incline-4",
+          "load": 65,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 1
+        }
+      ]
+    }
+  ]
+}
