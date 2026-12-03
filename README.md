@@ -39,6 +39,8 @@ Each workout is stored at `data/workouts/YYYY-MM-DD_ID.json`:
 
 Optional set fields are `rir`, `rpe`, `side`, `kind`, and `notes`. `kind` is `working`, `warmup`, or `drop`.
 
+Zero reps records a failed attempt, not a completed lift. Failed attempts are excluded from strength estimates and records.
+
 ## Comparison rule
 
 The only comparable identity is:
