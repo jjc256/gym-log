@@ -54,6 +54,20 @@
           "unit": "lb",
           "reps": 6,
           "rir": 1
+        },
+        {
+          "id": "2026-12-03-collegetown-terrace-weighted-pull-up-3",
+          "load": 90,
+          "unit": "lb",
+          "reps": 0,
+          "rir": 0
+        },
+        {
+          "id": "2026-12-03-collegetown-terrace-weighted-pull-up-4",
+          "load": 45,
+          "unit": "lb",
+          "reps": 2,
+          "rir": 0
         }
       ]
     }
