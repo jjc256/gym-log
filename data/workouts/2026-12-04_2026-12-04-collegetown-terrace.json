@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-04-collegetown-terrace",
+  "date": "2026-12-04",
+  "location": "collegetown-terrace",
+  "exercises": [
+    {
+      "exercise": "lateral-raise",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2026-12-04-collegetown-terrace-lateral-raise-1",
+          "load": 55,
+          "unit": "lb",
+          "reps": 7,
+          "side": "right",
+          "rir": 1
+        },
+        {
+          "id": "2026-12-04-collegetown-terrace-lateral-raise-2",
+          "load": 55,
+          "unit": "lb",
+          "reps": 7,
+          "side": "left",
+          "rir": 3
+        },
+        {
+          "id": "2026-12-04-collegetown-terrace-lateral-raise-3",
+          "load": 60,
+          "unit": "lb",
+          "reps": 4,
+          "side": "right",
+          "rir": 0
+        },
+        {
+          "id": "2026-12-04-collegetown-terrace-lateral-raise-4",
+          "load": 60,
+          "unit": "lb",
+          "reps": 5,
+          "side": "left",
+          "rir": 1
+        }
+      ]
+    }
+  ]
+}
