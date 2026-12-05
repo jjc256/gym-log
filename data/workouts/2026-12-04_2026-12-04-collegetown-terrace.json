@@ -40,6 +40,26 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "preacher-curl",
+      "equipment": "bicep-curl-machine",
+      "sets": [
+        {
+          "id": "2026-12-04-collegetown-terrace-preacher-curl-1",
+          "load": 70,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-04-collegetown-terrace-preacher-curl-2",
+          "load": 70,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
