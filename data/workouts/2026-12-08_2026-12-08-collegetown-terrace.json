@@ -40,6 +40,40 @@
           "side": "left"
         }
       ]
+    },
+    {
+      "exercise": "chest-press",
+      "equipment": "chest-press-machine",
+      "sets": [
+        {
+          "id": "2026-12-08-collegetown-terrace-chest-press-1",
+          "load": 125,
+          "unit": "lb",
+          "reps": 10,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-08-collegetown-terrace-chest-press-2",
+          "load": 205,
+          "unit": "lb",
+          "reps": 3,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-08-collegetown-terrace-chest-press-3",
+          "load": 235,
+          "unit": "lb",
+          "reps": 1,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-08-collegetown-terrace-chest-press-4",
+          "load": 245,
+          "unit": "lb",
+          "reps": 2,
+          "kind": "working"
+        }
+      ]
     }
   ]
 }
