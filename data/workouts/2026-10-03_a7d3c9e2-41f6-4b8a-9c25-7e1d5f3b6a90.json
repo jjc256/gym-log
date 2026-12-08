@@ -70,7 +70,7 @@
     },
     {
       "exercise": "chest-press",
-      "equipment": "machine",
+      "equipment": "chest-press-machine",
       "sets": [
         {
           "id": "8a27d9c1-2e31-4a74-9c5e-1f6b3d8a0427",
