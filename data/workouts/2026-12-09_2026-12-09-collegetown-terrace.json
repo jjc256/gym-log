@@ -29,6 +29,26 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "preacher-curl",
+      "equipment": "preacher-curl-machine",
+      "sets": [
+        {
+          "id": "2026-12-09-collegetown-terrace-preacher-curl-1",
+          "load": 70,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 0
+        },
+        {
+          "id": "2026-12-09-collegetown-terrace-preacher-curl-2",
+          "load": 70,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 0
+        }
+      ]
     }
   ]
 }
