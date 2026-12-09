@@ -51,6 +51,23 @@ assert.ok(increasing.days.filter(day=>day.estimatePR).every((day,i,list)=>i===0|
 
 assert.equal(recordSeries([{...base,reps:1,rir:undefined},{...base,id:'l',workout:'wl',side:'left',reps:1,rir:undefined}]).length,2);
 
+
+const chestPress=strengthSeries([
+  {...base,id:'warmup',load:235,reps:1,rir:undefined,kind:'warmup'},
+  {...base,id:'working',load:245,reps:2,rir:0,kind:'working'}
+])[0];
+assert.equal(chestPress.actualPR,null);
+assert.ok(Math.abs(chestPress.bestEstimate.value-245*(1+2/30))<1e-9);
+const testedMax=strengthSeries([
+  {...base,id:'max',load:200,reps:1,rir:0},
+  {...base,id:'submax',load:210,reps:1,rir:1},
+  {...base,id:'unknown',load:220,reps:1,rir:undefined},
+  {...base,id:'warmup',load:230,reps:1,rir:undefined,kind:'warmup'},
+  {...base,id:'drop',load:240,reps:1,rir:0,kind:'drop'}
+])[0];
+assert.equal(testedMax.actualPR.row.id,'max');
+assert.equal(testedMax.actualPR.value,200);
+
 const workout=(date,kinds)=>({date,exercises:[{sets:kinds.map(kind=>({kind}))}]});
 const weeks=weeklyActivity([workout('2026-09-06',['working','warmup']),workout('2026-09-10',['working'])],new Date(2026,8,10));
 assert.equal(weeks.at(-1).sets,2);
