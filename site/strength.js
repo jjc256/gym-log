@@ -42,7 +42,7 @@ function strengthSeries(rows, unit = 'lb') {
         if (betterEstimate(candidate, day.estimate)) day.estimate = candidate;
       }
     }
-    if ((row.kind || 'working') === 'working' && row.reps === 1 && row.rir === 0 && Number.isFinite(load) && load > 0) {
+    if (Number.isInteger(row.reps) && row.reps >= 1 && Number.isFinite(load) && load > 0) {
       const candidate = {row, value:load};
       if (betterActual(candidate, day.actual)) day.actual = candidate;
     }
