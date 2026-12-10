@@ -102,6 +102,28 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "weighted-pull-up",
+      "equipment": "pull-up-bar",
+      "sets": [
+        {
+          "id": "2026-12-10-collegetown-terrace-weighted-pull-up-1",
+          "load": 35,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 1,
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-weighted-pull-up-2",
+          "load": 25,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1,
+          "kind": "working"
+        }
+      ]
     }
   ]
 }
