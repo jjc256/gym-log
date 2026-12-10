@@ -124,6 +124,35 @@
           "kind": "working"
         }
       ]
+    },
+    {
+      "exercise": "rear-delt-fly",
+      "equipment": "rear-delt-fly-machine",
+      "sets": [
+        {
+          "id": "2026-12-10-collegetown-terrace-rear-delt-fly-1",
+          "load": 80,
+          "unit": "lb",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-rear-delt-fly-2",
+          "load": 120,
+          "unit": "lb",
+          "reps": 10,
+          "kind": "working",
+          "rir": 1
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-rear-delt-fly-3",
+          "load": 130,
+          "unit": "lb",
+          "reps": 7,
+          "kind": "working",
+          "rir": 1
+        }
+      ]
     }
   ]
 }
