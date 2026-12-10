@@ -44,6 +44,64 @@
           "notes": "Failed attempt"
         }
       ]
+    },
+    {
+      "exercise": "lateral-raise",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2026-12-10-collegetown-terrace-lateral-1",
+          "load": 30,
+          "unit": "lb",
+          "reps": 7,
+          "side": "right",
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-lateral-2",
+          "load": 35,
+          "unit": "lb",
+          "reps": 7,
+          "side": "left",
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-lateral-3",
+          "load": 55,
+          "unit": "lb",
+          "reps": 8,
+          "side": "right",
+          "kind": "working",
+          "rir": 1
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-lateral-4",
+          "load": 55,
+          "unit": "lb",
+          "reps": 8,
+          "side": "left",
+          "kind": "working",
+          "rir": 1
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-lateral-5",
+          "load": 55,
+          "unit": "lb",
+          "reps": 6,
+          "side": "right",
+          "kind": "working",
+          "rir": 1
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-lateral-6",
+          "load": 55,
+          "unit": "lb",
+          "reps": 6,
+          "side": "left",
+          "kind": "working",
+          "rir": 2
+        }
+      ]
     }
   ]
 }
