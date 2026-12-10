@@ -175,6 +175,28 @@
           "kind": "working"
         }
       ]
+    },
+    {
+      "exercise": "preacher-curl",
+      "equipment": "bicep-curl-machine",
+      "sets": [
+        {
+          "id": "2026-12-10-collegetown-terrace-preacher-curl-1",
+          "load": 70,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 2,
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-preacher-curl-2",
+          "load": 60,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2,
+          "kind": "working"
+        }
+      ]
     }
   ]
 }
