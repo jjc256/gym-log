@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-10-collegetown-terrace",
+  "date": "2026-12-10",
+  "location": "collegetown-terrace",
+  "exercises": [
+    {
+      "exercise": "bench-press",
+      "equipment": "smith-machine",
+      "sets": [
+        {
+          "id": "2026-12-10-collegetown-terrace-bench-1",
+          "load": 85,
+          "unit": "lb",
+          "reps": 10,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-bench-2",
+          "load": 155,
+          "unit": "lb",
+          "reps": 3,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-bench-3",
+          "load": 165,
+          "unit": "lb",
+          "reps": 1,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-bench-4",
+          "load": 175,
+          "unit": "lb",
+          "reps": 1,
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-10-collegetown-terrace-bench-5",
+          "load": 180,
+          "unit": "lb",
+          "reps": 0,
+          "kind": "working",
+          "notes": "Failed attempt"
+        }
+      ]
+    }
+  ]
+}
