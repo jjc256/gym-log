@@ -66,6 +66,48 @@
           "kind": "working"
         }
       ]
+    },
+    {
+      "exercise": "sagittal-row",
+      "equipment": "seated-row-machine",
+      "notes": "Lower weight because form was corrected.",
+      "sets": [
+        {
+          "id": "2026-12-11-collegetown-terrace-sagittal-row-1",
+          "load": 100,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2,
+          "side": "right",
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-11-collegetown-terrace-sagittal-row-2",
+          "load": 100,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2,
+          "side": "left",
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-11-collegetown-terrace-sagittal-row-3",
+          "load": 100,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 2,
+          "side": "right",
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-11-collegetown-terrace-sagittal-row-4",
+          "load": 100,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2,
+          "kind": "working"
+        }
+      ]
     }
   ]
 }
