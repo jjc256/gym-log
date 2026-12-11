@@ -130,6 +130,28 @@
           "kind": "working"
         }
       ]
+    },
+    {
+      "exercise": "kelso-shrug",
+      "equipment": "seated-row-machine",
+      "sets": [
+        {
+          "id": "2026-12-11-collegetown-terrace-kelso-shrug-1",
+          "load": 240,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2,
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-11-collegetown-terrace-kelso-shrug-2",
+          "load": 200,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 3,
+          "kind": "working"
+        }
+      ]
     }
   ]
 }
