@@ -108,6 +108,28 @@
           "kind": "working"
         }
       ]
+    },
+    {
+      "exercise": "hammer-curl",
+      "equipment": "bicep-curl-machine",
+      "sets": [
+        {
+          "id": "2026-12-11-collegetown-terrace-hammer-curl-1",
+          "load": 70,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1,
+          "kind": "working"
+        },
+        {
+          "id": "2026-12-11-collegetown-terrace-hammer-curl-2",
+          "load": 70,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 1,
+          "kind": "working"
+        }
+      ]
     }
   ]
 }
