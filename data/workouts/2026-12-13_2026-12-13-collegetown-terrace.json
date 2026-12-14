@@ -22,6 +22,26 @@
           "rir": 0
         }
       ]
+    },
+    {
+      "exercise": "incline-bench-press",
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "id": "2026-12-13-collegetown-terrace-incline-bench-press-1",
+          "load": 70,
+          "unit": "lb",
+          "reps": 3,
+          "rir": 0
+        },
+        {
+          "id": "2026-12-13-collegetown-terrace-incline-bench-press-2",
+          "load": 65,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
