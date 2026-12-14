@@ -42,6 +42,26 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "overhead-press",
+      "equipment": "overhead-press-machine",
+      "sets": [
+        {
+          "id": "2026-12-13-collegetown-terrace-overhead-press-1",
+          "load": 150,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 2
+        },
+        {
+          "id": "2026-12-13-collegetown-terrace-overhead-press-2",
+          "load": 150,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
