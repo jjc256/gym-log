@@ -13,6 +13,13 @@
           "unit": "lb",
           "reps": 6,
           "rir": 2
+        },
+        {
+          "id": "2026-12-14-collegetown-terrace-tricep-extension-2",
+          "load": 75,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 2
         }
       ]
     }
