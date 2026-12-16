@@ -108,6 +108,26 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "abdominal-crunch",
+      "equipment": "abdominal-crunch-machine",
+      "sets": [
+        {
+          "id": "2026-12-15-collegetown-terrace-abdominal-crunch-1",
+          "load": 120,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 3
+        },
+        {
+          "id": "2026-12-15-collegetown-terrace-abdominal-crunch-2",
+          "load": 130,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
