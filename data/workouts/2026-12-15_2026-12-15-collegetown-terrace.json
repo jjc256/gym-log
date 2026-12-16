@@ -128,6 +128,26 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "leg-curl",
+      "equipment": "leg-curl-machine",
+      "sets": [
+        {
+          "id": "2026-12-15-collegetown-terrace-leg-curl-1",
+          "load": 150,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-15-collegetown-terrace-leg-curl-2",
+          "load": 140,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
