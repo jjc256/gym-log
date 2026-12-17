@@ -182,5 +182,10 @@
     "id": "supinated-curl",
     "name": "Supinated curl",
     "aliases": []
+  },
+  {
+    "id": "keenan-flaps",
+    "name": "Keenan flaps",
+    "aliases": []
   }
 ]
