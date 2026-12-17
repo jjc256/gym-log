@@ -36,6 +36,44 @@
           "rir": 0
         }
       ]
+    },
+    {
+      "exercise": "keenan-flaps",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2026-12-17-collegetown-terrace-keenan-flaps-1",
+          "load": 45,
+          "unit": "lb",
+          "reps": 10,
+          "rir": 5,
+          "side": "right"
+        },
+        {
+          "id": "2026-12-17-collegetown-terrace-keenan-flaps-2",
+          "load": 45,
+          "unit": "lb",
+          "reps": 10,
+          "rir": 5,
+          "side": "left"
+        },
+        {
+          "id": "2026-12-17-collegetown-terrace-keenan-flaps-3",
+          "load": 55,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 0,
+          "side": "right"
+        },
+        {
+          "id": "2026-12-17-collegetown-terrace-keenan-flaps-4",
+          "load": 50,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 1,
+          "side": "left"
+        }
+      ]
     }
   ]
 }
