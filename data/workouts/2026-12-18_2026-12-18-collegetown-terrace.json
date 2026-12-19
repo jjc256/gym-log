@@ -110,6 +110,17 @@
           "side": "right"
         }
       ]
+    },
+    {
+      "exercise": "pull-up",
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "id": "2026-12-18-collegetown-terrace-pull-up-1",
+          "reps": 13,
+          "rir": 0
+        }
+      ]
     }
   ]
 }
