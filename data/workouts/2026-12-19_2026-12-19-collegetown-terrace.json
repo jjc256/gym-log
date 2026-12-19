@@ -157,6 +157,34 @@
           "rir": 0
         }
       ]
+    },
+    {
+      "exercise": "kelso-shrug",
+      "equipment": "seated-row-machine",
+      "sets": [
+        {
+          "id": "2026-12-19-collegetown-terrace-kelso-shrug-1",
+          "load": 100,
+          "unit": "lb",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-kelso-shrug-2",
+          "load": 190,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 5,
+          "notes": "Making sure no spinal flexion is happening."
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-kelso-shrug-3",
+          "load": 210,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 3
+        }
+      ]
     }
   ]
 }
