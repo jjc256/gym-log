@@ -185,6 +185,26 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "leg-press",
+      "equipment": "leg-press-machine",
+      "sets": [
+        {
+          "id": "2026-12-19-collegetown-terrace-leg-press-1",
+          "load": 85,
+          "unit": "lb",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-leg-press-2",
+          "load": 175,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 3
+        }
+      ]
     }
   ]
 }
