@@ -175,6 +175,33 @@
           "side": "left"
         }
       ]
+    },
+    {
+      "exercise": "back-extension",
+      "equipment": "back-extension-machine",
+      "sets": [
+        {
+          "id": "2026-12-18-collegetown-terrace-back-extension-1",
+          "unit": "lb",
+          "load": 70,
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-back-extension-2",
+          "unit": "lb",
+          "load": 100,
+          "reps": 8,
+          "rir": 5
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-back-extension-3",
+          "unit": "lb",
+          "load": 120,
+          "reps": 8,
+          "rir": 3
+        }
+      ]
     }
   ]
 }
