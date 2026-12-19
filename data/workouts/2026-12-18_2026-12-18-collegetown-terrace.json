@@ -56,6 +56,60 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "sagittal-row",
+      "equipment": "seated-row-machine",
+      "sets": [
+        {
+          "id": "2026-12-18-collegetown-terrace-sagittal-row-1",
+          "load": 50,
+          "reps": 8,
+          "kind": "warmup",
+          "unit": "lb",
+          "side": "left"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-sagittal-row-2",
+          "load": 50,
+          "reps": 8,
+          "kind": "warmup",
+          "unit": "lb",
+          "side": "right"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-sagittal-row-3",
+          "load": 90,
+          "reps": 6,
+          "rir": 2,
+          "unit": "lb",
+          "side": "left"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-sagittal-row-4",
+          "load": 90,
+          "reps": 6,
+          "rir": 2,
+          "unit": "lb",
+          "side": "right"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-sagittal-row-5",
+          "load": 90,
+          "reps": 6,
+          "rir": 3,
+          "unit": "lb",
+          "side": "left"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-sagittal-row-6",
+          "load": 90,
+          "reps": 6,
+          "rir": 3,
+          "unit": "lb",
+          "side": "right"
+        }
+      ]
     }
   ]
 }
