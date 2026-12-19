@@ -202,6 +202,34 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "seated-row",
+      "equipment": "seated-row-machine",
+      "notes": "Lower weight because fixed arm path",
+      "sets": [
+        {
+          "id": "2026-12-18-collegetown-terrace-seated-row-1",
+          "unit": "lb",
+          "load": 90,
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-seated-row-2",
+          "unit": "lb",
+          "load": 180,
+          "reps": 8,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-18-collegetown-terrace-seated-row-3",
+          "unit": "lb",
+          "load": 180,
+          "reps": 8,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
