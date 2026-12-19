@@ -83,6 +83,33 @@
           "rir": 0
         }
       ]
+    },
+    {
+      "exercise": "overhead-tricep-extension",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2026-12-19-collegetown-terrace-overhead-tricep-extension-1",
+          "load": 40,
+          "unit": "lb",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-overhead-tricep-extension-2",
+          "load": 70,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-overhead-tricep-extension-3",
+          "load": 70,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 0
+        }
+      ]
     }
   ]
 }
