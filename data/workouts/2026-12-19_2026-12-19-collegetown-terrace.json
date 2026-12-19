@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-19-collegetown-terrace",
+  "date": "2026-12-19",
+  "location": "collegetown-terrace",
+  "exercises": [
+    {
+      "exercise": "overhead-press",
+      "equipment": "overhead-press-machine",
+      "sets": [
+        {
+          "id": "2026-12-19-collegetown-terrace-overhead-press-1",
+          "load": 80,
+          "unit": "lb",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-overhead-press-2",
+          "load": 150,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-19-collegetown-terrace-overhead-press-3",
+          "load": 150,
+          "unit": "lb",
+          "reps": 5,
+          "rir": 1
+        }
+      ]
+    }
+  ]
+}
