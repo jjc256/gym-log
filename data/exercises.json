@@ -192,5 +192,9 @@
     "id": "back-extension",
     "name": "Back extension",
     "aliases": []
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat pulldown"
   }
 ]
