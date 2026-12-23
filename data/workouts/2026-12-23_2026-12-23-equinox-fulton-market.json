@@ -62,6 +62,60 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "lateral-raise",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2026-12-23-equinox-fulton-market-lateral-raise-1",
+          "load": 12.5,
+          "unit": "lb",
+          "reps": 8,
+          "side": "left",
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-lateral-raise-2",
+          "load": 12.5,
+          "unit": "lb",
+          "reps": 8,
+          "side": "right",
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-lateral-raise-3",
+          "load": 22.5,
+          "unit": "lb",
+          "reps": 8,
+          "side": "right",
+          "rir": 1
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-lateral-raise-4",
+          "load": 22.5,
+          "unit": "lb",
+          "reps": 8,
+          "side": "left",
+          "rir": 0
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-lateral-raise-5",
+          "load": 22.5,
+          "unit": "lb",
+          "reps": 8,
+          "side": "right",
+          "rir": 2
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-lateral-raise-6",
+          "load": 22.5,
+          "unit": "lb",
+          "reps": 6,
+          "side": "left",
+          "rir": 0
+        }
+      ]
     }
   ]
 }
