@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-23-equinox-fulton-market",
+  "date": "2026-12-23",
+  "location": "equinox-fulton-market",
+  "exercises": [
+    {
+      "exercise": "bench-press",
+      "equipment": "barbell",
+      "sets": [
+        {
+          "id": "2026-12-23-equinox-fulton-market-bench-1",
+          "load": 95,
+          "unit": "lb",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-bench-2",
+          "load": 135,
+          "unit": "lb",
+          "reps": 3,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-bench-3",
+          "load": 155,
+          "unit": "lb",
+          "reps": 4,
+          "rir": 1
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-bench-4",
+          "load": 145,
+          "unit": "lb",
+          "reps": 7,
+          "rir": 2
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-bench-5",
+          "load": 145,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 2
+        }
+      ]
+    }
+  ]
+}
