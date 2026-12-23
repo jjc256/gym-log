@@ -43,6 +43,25 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "lat-pulldown",
+      "sets": [
+        {
+          "id": "2026-12-23-equinox-fulton-market-lat-pulldown-1",
+          "load": 230,
+          "unit": "lb",
+          "reps": 10,
+          "rir": 4
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-lat-pulldown-2",
+          "load": 250,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
