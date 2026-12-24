@@ -136,6 +136,33 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "preacher-curl",
+      "equipment": "bicep-curl-machine",
+      "sets": [
+        {
+          "id": "2026-12-23-equinox-fulton-market-preacher-curl-1",
+          "load": 65,
+          "unit": "lb",
+          "reps": 6,
+          "kind": "warmup"
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-preacher-curl-2",
+          "load": 95,
+          "unit": "lb",
+          "reps": 8,
+          "rir": 2
+        },
+        {
+          "id": "2026-12-23-equinox-fulton-market-preacher-curl-3",
+          "load": 100,
+          "unit": "lb",
+          "reps": 6,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
