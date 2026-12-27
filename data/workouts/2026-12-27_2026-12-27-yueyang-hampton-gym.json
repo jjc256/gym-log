@@ -37,6 +37,26 @@
           "side": "right"
         }
       ]
+    },
+    {
+      "exercise": "lateral-raise",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-12-27-yueyang-hampton-gym-lateral-raise-1",
+          "load": 10,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 3
+        },
+        {
+          "id": "2026-12-27-yueyang-hampton-gym-lateral-raise-2",
+          "load": 10,
+          "unit": "kg",
+          "reps": 10,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
