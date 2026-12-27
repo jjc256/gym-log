@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-27-yueyang-hampton-gym",
+  "date": "2026-12-27",
+  "location": "yueyang-hampton-gym",
+  "exercises": [
+    {
+      "exercise": "bicep-curl",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-12-27-yueyang-hampton-gym-bicep-curl-1",
+          "load": 15,
+          "unit": "kg",
+          "reps": 9,
+          "rir": 2
+        }
+      ]
+    }
+  ]
+}
