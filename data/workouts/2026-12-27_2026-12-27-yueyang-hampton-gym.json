@@ -15,6 +15,28 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "preacher-curl",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-12-27-yueyang-hampton-gym-preacher-curl-1",
+          "load": 10,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 4,
+          "side": "left"
+        },
+        {
+          "id": "2026-12-27-yueyang-hampton-gym-preacher-curl-2",
+          "load": 10,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 4,
+          "side": "right"
+        }
+      ]
     }
   ]
 }
