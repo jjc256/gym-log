@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-28-yueyang-hampton-gym",
+  "date": "2026-12-28",
+  "location": "yueyang-hampton-gym",
+  "exercises": [
+    {
+      "exercise": "lateral-raise",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-12-28-yueyang-hampton-gym-lateral-raise-1",
+          "load": 10,
+          "unit": "kg",
+          "reps": 10,
+          "rir": 3,
+          "side": "left"
+        },
+        {
+          "id": "2026-12-28-yueyang-hampton-gym-lateral-raise-2",
+          "load": 10,
+          "unit": "kg",
+          "reps": 10,
+          "rir": 3,
+          "side": "right"
+        }
+      ]
+    }
+  ]
+}
