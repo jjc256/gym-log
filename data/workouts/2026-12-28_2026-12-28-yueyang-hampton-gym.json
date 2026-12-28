@@ -37,6 +37,19 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "bicep-curl",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-12-28-yueyang-hampton-gym-bicep-curl-1",
+          "load": 15,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 3
+        }
+      ]
     }
   ]
 }
