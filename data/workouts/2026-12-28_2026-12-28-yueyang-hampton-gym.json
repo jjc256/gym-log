@@ -24,6 +24,19 @@
           "side": "right"
         }
       ]
+    },
+    {
+      "exercise": "hammer-curl",
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "id": "2026-12-28-yueyang-hampton-gym-hammer-curl-1",
+          "load": 15,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 3
+        }
+      ]
     }
   ]
 }
