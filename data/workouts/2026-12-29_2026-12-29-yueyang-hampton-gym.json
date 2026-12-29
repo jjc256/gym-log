@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-29-yueyang-hampton-gym",
+  "date": "2026-12-29",
+  "location": "yueyang-hampton-gym",
+  "exercises": [
+    {
+      "exercise": "overhead-press",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2026-12-29-yueyang-hampton-gym-overhead-press-1",
+          "load": 20,
+          "unit": "kg",
+          "reps": 10,
+          "rir": 3
+        },
+        {
+          "id": "2026-12-29-yueyang-hampton-gym-overhead-press-2",
+          "load": 25,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 3,
+          "notes": "Estimated resistance: used 20 kg dumbbells with additional downward pressure from mom because 25 kg dumbbells were unavailable."
+        },
+        {
+          "id": "2026-12-29-yueyang-hampton-gym-overhead-press-3",
+          "load": 25,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 2,
+          "notes": "Estimated resistance: used 20 kg dumbbells with additional downward pressure from mom because 25 kg dumbbells were unavailable."
+        }
+      ]
+    }
+  ]
+}
