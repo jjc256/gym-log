@@ -31,6 +31,26 @@
           "notes": "Estimated resistance: used 20 kg dumbbells with additional downward pressure from mom because 25 kg dumbbells were unavailable."
         }
       ]
+    },
+    {
+      "exercise": "hammer-curl",
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "id": "2026-12-29-yueyang-hampton-gym-hammer-curl-1",
+          "load": 20,
+          "unit": "kg",
+          "reps": 6,
+          "rir": 2
+        },
+        {
+          "id": "2026-12-29-yueyang-hampton-gym-hammer-curl-2",
+          "load": 20,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
