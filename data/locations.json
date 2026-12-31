@@ -18,5 +18,10 @@
     "id": "yueyang-hampton-gym",
     "name": "Yueyang Hampton Gym",
     "aliases": []
+  },
+  {
+    "id": "garden-hotel-gym",
+    "name": "Garden Hotel Gym",
+    "aliases": []
   }
 ]
