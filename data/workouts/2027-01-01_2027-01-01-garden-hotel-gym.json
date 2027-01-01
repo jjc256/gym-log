@@ -120,6 +120,33 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "abdominal-crunch",
+      "equipment": "abdominal-crunch-machine",
+      "sets": [
+        {
+          "id": "2027-01-01-garden-hotel-gym-abdominal-crunch-1",
+          "load": 40,
+          "unit": "kg",
+          "reps": 6,
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-abdominal-crunch-2",
+          "load": 55,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 2
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-abdominal-crunch-3",
+          "load": 55,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 3
+        }
+      ]
     }
   ]
 }
