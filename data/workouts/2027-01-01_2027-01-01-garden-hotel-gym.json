@@ -55,6 +55,26 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "bicep-curl",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2027-01-01-garden-hotel-gym-bicep-curl-1",
+          "load": 16,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 2
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-bicep-curl-2",
+          "load": 16,
+          "unit": "kg",
+          "reps": 6,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
