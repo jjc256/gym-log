@@ -29,6 +29,32 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "lat-pulldown",
+      "sets": [
+        {
+          "id": "2027-01-01-garden-hotel-gym-lat-pulldown-1",
+          "load": 40,
+          "unit": "kg",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-lat-pulldown-2",
+          "load": 60,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 2
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-lat-pulldown-3",
+          "load": 65,
+          "unit": "kg",
+          "reps": 6,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
