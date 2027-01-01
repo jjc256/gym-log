@@ -147,6 +147,33 @@
           "rir": 3
         }
       ]
+    },
+    {
+      "exercise": "kelso-shrug",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2027-01-01-garden-hotel-gym-kelso-shrug-1",
+          "load": 37.5,
+          "unit": "kg",
+          "reps": 6,
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-kelso-shrug-2",
+          "load": 50,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 2
+        },
+        {
+          "id": "2027-01-01-garden-hotel-gym-kelso-shrug-3",
+          "load": 50,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 2
+        }
+      ]
     }
   ]
 }
