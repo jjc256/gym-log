@@ -137,6 +137,28 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "kelso-shrug",
+      "equipment": "smith-machine",
+      "sets": [
+        {
+          "id": "2027-01-02-garden-hotel-gym-kelso-shrug-1",
+          "load": 90,
+          "unit": "kg",
+          "reps": 6,
+          "rir": 1,
+          "notes": "Grip strength limited performance."
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-kelso-shrug-2",
+          "load": 90,
+          "unit": "kg",
+          "reps": 6,
+          "rir": 1,
+          "notes": "Grip strength limited performance."
+        }
+      ]
     }
   ]
 }
