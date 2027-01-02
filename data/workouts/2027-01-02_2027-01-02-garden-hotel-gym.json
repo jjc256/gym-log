@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-02-garden-hotel-gym",
+  "date": "2027-01-02",
+  "location": "garden-hotel-gym",
+  "exercises": [
+    {
+      "exercise": "overhead-press",
+      "equipment": "dumbbells",
+      "sets": [
+        {
+          "id": "2027-01-02-garden-hotel-gym-overhead-press-1",
+          "load": 22,
+          "unit": "kg",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-overhead-press-2",
+          "load": 30,
+          "unit": "kg",
+          "reps": 4,
+          "rir": 1
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-overhead-press-3",
+          "load": 30,
+          "unit": "kg",
+          "reps": 5,
+          "rir": 1
+        }
+      ]
+    }
+  ]
+}
