@@ -110,6 +110,33 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "bicep-curl",
+      "equipment": "bicep-curl-machine",
+      "sets": [
+        {
+          "id": "2027-01-02-garden-hotel-gym-bicep-curl-1",
+          "load": 20,
+          "unit": "kg",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-bicep-curl-2",
+          "load": 30,
+          "unit": "kg",
+          "reps": 8,
+          "rir": 1
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-bicep-curl-3",
+          "load": 30,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
