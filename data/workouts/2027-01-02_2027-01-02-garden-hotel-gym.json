@@ -29,6 +29,60 @@
           "rir": 1
         }
       ]
+    },
+    {
+      "exercise": "lateral-raise",
+      "equipment": "cable-machine",
+      "sets": [
+        {
+          "id": "2027-01-02-garden-hotel-gym-lateral-raise-1",
+          "load": 2.5,
+          "unit": "kg",
+          "reps": 8,
+          "side": "right",
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-lateral-raise-2",
+          "load": 2.5,
+          "unit": "kg",
+          "reps": 8,
+          "side": "left",
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-lateral-raise-3",
+          "load": 7.5,
+          "unit": "kg",
+          "reps": 7,
+          "side": "right",
+          "rir": 1
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-lateral-raise-4",
+          "load": 7.5,
+          "unit": "kg",
+          "reps": 7,
+          "side": "left",
+          "rir": 2
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-lateral-raise-5",
+          "load": 7.5,
+          "unit": "kg",
+          "reps": 7,
+          "side": "right",
+          "rir": 2
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-lateral-raise-6",
+          "load": 7.5,
+          "unit": "kg",
+          "reps": 7,
+          "side": "left",
+          "rir": 2
+        }
+      ]
     }
   ]
 }
