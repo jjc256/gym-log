@@ -83,6 +83,33 @@
           "rir": 2
         }
       ]
+    },
+    {
+      "exercise": "tricep-extension",
+      "equipment": "tricep-extension-machine",
+      "sets": [
+        {
+          "id": "2027-01-02-garden-hotel-gym-tricep-extension-1",
+          "load": 25,
+          "unit": "kg",
+          "reps": 8,
+          "kind": "warmup"
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-tricep-extension-2",
+          "load": 50,
+          "unit": "kg",
+          "reps": 7,
+          "rir": 1
+        },
+        {
+          "id": "2027-01-02-garden-hotel-gym-tricep-extension-3",
+          "load": 50,
+          "unit": "kg",
+          "reps": 6,
+          "rir": 1
+        }
+      ]
     }
   ]
 }
